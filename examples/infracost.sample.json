@@ -1,0 +1,13 @@
+{
+  "projects": [
+    {
+      "name": "terraform",
+      "breakdown": {
+        "resources": [
+          {"name": "azurerm_storage_account.cost_exports", "monthlyCost": "21.40", "diff": "5.20"},
+          {"name": "azurerm_log_analytics_workspace.this", "monthlyCost": "48.30", "diff": "12.00"}
+        ]
+      }
+    }
+  ]
+}

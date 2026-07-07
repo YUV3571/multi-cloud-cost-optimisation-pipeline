@@ -1,0 +1,25 @@
+{
+  "resources": [
+    {
+      "resourceId": "/subscriptions/demo/resourceGroups/rg-finops/providers/Microsoft.Compute/virtualMachines/api-prod-01",
+      "resourceGroup": "rg-finops",
+      "resourceType": "Microsoft.Compute/virtualMachines",
+      "monthlyCostUsd": 312.44,
+      "tags": {"environment": "prod", "owner": "platform"}
+    },
+    {
+      "resourceId": "/subscriptions/demo/resourceGroups/rg-finops/providers/Microsoft.ContainerService/managedClusters/aks-platform",
+      "resourceGroup": "rg-finops",
+      "resourceType": "Microsoft.ContainerService/managedClusters",
+      "monthlyCostUsd": 184.10,
+      "tags": {"environment": "shared", "owner": "platform"}
+    },
+    {
+      "resourceId": "/subscriptions/demo/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/batch-dev-01",
+      "resourceGroup": "rg-dev",
+      "resourceType": "Microsoft.Compute/virtualMachines",
+      "monthlyCostUsd": 126.80,
+      "tags": {"environment": "dev", "owner": "data"}
+    }
+  ]
+}

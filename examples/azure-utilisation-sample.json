@@ -1,0 +1,22 @@
+{
+  "resources": [
+    {
+      "resourceId": "/subscriptions/demo/resourceGroups/rg-finops/providers/Microsoft.Compute/virtualMachines/api-prod-01",
+      "avgCpuPercent": 14,
+      "avgMemoryPercent": 28,
+      "daysIdle": 0
+    },
+    {
+      "resourceId": "/subscriptions/demo/resourceGroups/rg-finops/providers/Microsoft.ContainerService/managedClusters/aks-platform",
+      "avgCpuPercent": 48,
+      "avgMemoryPercent": 54,
+      "daysIdle": 0
+    },
+    {
+      "resourceId": "/subscriptions/demo/resourceGroups/rg-dev/providers/Microsoft.Compute/virtualMachines/batch-dev-01",
+      "avgCpuPercent": 4,
+      "avgMemoryPercent": 11,
+      "daysIdle": 21
+    }
+  ]
+}
